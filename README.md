@@ -1,5 +1,3 @@
-# xela-tmp-sensor-module
-Hardware design and PCB layout for a TMP118-based I2C temperature sensor array
 # XELA Sensor Board - TMP118 Tactile Array
 
 ![Enclosure Design](Docs/Exterior_Screenshot.png)
