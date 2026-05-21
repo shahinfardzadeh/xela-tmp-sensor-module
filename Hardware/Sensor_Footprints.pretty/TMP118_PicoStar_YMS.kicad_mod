@@ -1,0 +1,96 @@
+(footprint "TMP118_PicoStar_YMS"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9924e243-2edf-4da1-bcd2-c27e0a93bb0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TMP118_PicoStar_YMS"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b9972486-c8c9-4f2e-8dff-c706897ff9b0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47eb57ea-4b35-40e7-83ed-0ce5ffd02fc5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15e8ed8c-c48a-4498-ab34-34c93966c9c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e9375fa8-4cad-4fff-9133-ce7c95abb8bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "A1" smd circle
+		(at -0.15 -0.15)
+		(size 0.16 0.16)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "39809686-de83-4ea3-836d-d439ceef325c")
+	)
+	(pad "A2" smd circle
+		(at 0.15 -0.15)
+		(size 0.16 0.16)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1e14accf-271f-4d42-9485-613aa84a7676")
+	)
+	(pad "B1" smd circle
+		(at -0.15 0.15)
+		(size 0.16 0.16)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "069673d3-664f-4b67-8008-dbae57741b89")
+	)
+	(pad "B2" smd circle
+		(at 0.15 0.15 90)
+		(size 0.16 0.16)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "426b6c17-abb6-4ee4-b0bc-9482c65777c0")
+	)
+	(embedded_fonts no)
+)
